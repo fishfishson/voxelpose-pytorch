@@ -1,6 +1,9 @@
-numpy==1.26.4
-opencv-python==4.11.0.86
-packaging==25.0
-safetensors==0.6.2
-smplx==0.1.28
-torch==2.7.1
+tqdm
+json_tricks
+opencv_python
+prettytable
+scipy
+matplotlib
+easydict
+PyYAML
+tensorboardX
